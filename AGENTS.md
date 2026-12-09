@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep result calculations in the browser-safe statistics module with concrete tests, so pending outcomes never distort resolved accuracy.
+- Use owner-scoped Cloud tables and private avatar folders for account data; RLS remains the access boundary.
+- Keep search and AI calls in authenticated server functions, so workspace credentials never reach the browser.
+- Public workspace screens use one root identity subscriber and inline sign-in actions; private queries execute only with an authenticated user.

@@ -15,6 +15,13 @@
       "when": 1796845550355,
       "tag": "0001_create_user_profiles",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796845628841,
+      "tag": "0002_private_avatar_access",
+      "breakpoints": true
     }
   ]
 }
